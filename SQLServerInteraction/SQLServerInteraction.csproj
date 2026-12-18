@@ -20,7 +20,7 @@
     <!-- Patched floor for the SqlClient transitive PKCS dependency. -->
     <PackageReference Include="System.Security.Cryptography.Pkcs" Version="9.0.23" />
     <!-- Patched floor for the transitive System.Text.Json dependency (GHSA-jhxf-6qff-p2jg, GHSA-mr7c-36pq-2g89). -->
-    <PackageReference Include="System.Text.Json" Version="10.0.16" />
+    <PackageReference Include="System.Text.Json" Version="11.0.1" />
     <PackageReference Include="Azure.Identity" Version="1.21.0" />
     <PackageReference Include="Microsoft.Data.SqlClient" Version="7.1.2" />
   </ItemGroup>
